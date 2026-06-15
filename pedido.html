@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pedido realizado correctamente en Noir Essence." />
+  <title>Noir Essence | Pedido realizado</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir a la página principal">
+      <span class="brand-mark">✦</span>
+      <span>Noir Essence</span>
+    </a>
+    <nav class="top-menu" aria-label="Menú principal">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="cart-link" href="carrito.html">Carrito <span id="cart-count" class="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="success-shell">
+    <section class="success-card reveal">
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <p class="eyebrow">Confirmación</p>
+      <h1>Pedido realizado correctamente</h1>
+      <p id="order-status-text">Tu pedido fue registrado correctamente. Recibirás un correo de confirmación y un agente se pondrá en contacto contigo para confirmar el pago.</p>
+      <div id="last-order-summary" class="last-order-summary"></div>
+      <p class="redirect-text">Volverás a la página principal en <strong id="countdown">5</strong> segundos.</p>
+      <a class="btn btn-secondary" href="index.html">Volver ahora</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Noir Essence. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>

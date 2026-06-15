@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Carrito de compras de Noir Essence." />
+  <title>Noir Essence | Carrito</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir a la página principal">
+      <span class="brand-mark">✦</span>
+      <span>Noir Essence</span>
+    </a>
+    <nav class="top-menu" aria-label="Menú principal">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="cart-link active" href="carrito.html">Carrito <span id="cart-count" class="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading reveal">
+      <p class="eyebrow">Tu selección</p>
+      <h1>Carrito de compras</h1>
+      <p>Modifica unidades, elimina productos o continúa con tu pedido.</p>
+    </section>
+
+    <section class="cart-layout reveal delay-1">
+      <div id="cart-container" class="cart-container"></div>
+      <aside class="cart-summary" aria-label="Resumen del carrito">
+        <h2>Resumen</h2>
+        <div class="summary-row">
+          <span>Productos</span>
+          <strong id="summary-items">0</strong>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <strong id="summary-total">$0</strong>
+        </div>
+        <a id="checkout-link" class="btn btn-primary full" href="checkout.html">Comprar</a>
+        <a class="btn btn-secondary full" href="catalogo.html">Seguir comprando</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Noir Essence. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>

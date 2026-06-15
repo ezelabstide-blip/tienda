@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-label="Imagen pendiente">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1b1b1f"/>
+      <stop offset="0.5" stop-color="#070708"/>
+      <stop offset="1" stop-color="#2b2b2f"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1125" fill="url(#g)"/>
+  <g opacity="0.32" stroke="#fff" stroke-width="1">
+    <path d="M0 180h900M0 360h900M0 540h900M0 720h900M0 900h900"/>
+    <path d="M150 0v1125M300 0v1125M450 0v1125M600 0v1125M750 0v1125"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="328" y="334" width="244" height="462" rx="34" fill="#09090b" stroke="#f5f5f5" stroke-opacity="0.28" stroke-width="4"/>
+    <rect x="382" y="265" width="136" height="86" rx="18" fill="#111114" stroke="#f5f5f5" stroke-opacity="0.22" stroke-width="4"/>
+    <rect x="412" y="223" width="76" height="58" rx="12" fill="#0d0d10" stroke="#f5f5f5" stroke-opacity="0.18" stroke-width="4"/>
+    <path d="M380 510h140" stroke="#e7e2da" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <path d="M410 560h80" stroke="#e7e2da" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <text x="450" y="880" fill="#f5f5f5" font-family="Georgia, serif" font-size="44" text-anchor="middle" letter-spacing="2">NOIR ESSENCE</text>
+  <text x="450" y="932" fill="#c9c9cf" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" letter-spacing="6">SUBE TU IMAGEN JPG</text>
+</svg>

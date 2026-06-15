@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Formulario de compra de Noir Essence." />
+  <title>Noir Essence | Finalizar compra</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir a la página principal">
+      <span class="brand-mark">✦</span>
+      <span>Noir Essence</span>
+    </a>
+    <nav class="top-menu" aria-label="Menú principal">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="cart-link" href="carrito.html">Carrito <span id="cart-count" class="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page-shell checkout-shell">
+    <section class="page-heading reveal">
+      <p class="eyebrow">Datos de entrega</p>
+      <h1>Finalizar compra</h1>
+      <p>Completa tus datos para registrar el pedido.</p>
+    </section>
+
+    <section class="checkout-grid reveal delay-1">
+      <form id="checkout-form" class="checkout-form">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" placeholder="tu-correo@ejemplo.com" required />
+
+        <label for="phone">Número de celular</label>
+        <input id="phone" name="phone" type="tel" placeholder="Ej: +57 300 000 0000" required />
+
+        <label for="address">Dirección de entrega</label>
+        <textarea id="address" name="address" rows="5" placeholder="Ciudad, barrio, calle, referencia..." required></textarea>
+
+        <button id="place-order-btn" class="btn btn-primary full" type="submit">Realizar pedido</button>
+        <p id="checkout-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="order-preview">
+        <h2>Tu pedido</h2>
+        <div id="checkout-items"></div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <strong id="checkout-total">$0</strong>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Noir Essence. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="assets/js/email-config.js?v=1"></script>
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>

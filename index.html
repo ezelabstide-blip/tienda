@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tienda online de perfumes con diseño minimalista gótico." />
+  <title>Noir Essence | Inicio</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir a la página principal">
+      <span class="brand-mark">✦</span>
+      <span>Noir Essence</span>
+    </a>
+    <nav class="top-menu" aria-label="Menú principal">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="cart-link" href="carrito.html">Carrito <span id="cart-count" class="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Perfumería selecta</p>
+        <h1>Que se note tu presencia en cualquier lugar</h1>
+        <p class="hero-text">Descubre aromas intensos, sofisticados y memorables para cada estilo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="catalogo.html">Ver catálogo</a>
+          <a class="btn btn-secondary" href="nosotros.html">Conócenos</a>
+        </div>
+      </div>
+
+      <div class="video-frame reveal delay-1" aria-label="Video principal de la tienda">
+        <video class="hero-video" autoplay muted loop playsinline controls>
+          <source src="assets/video/video1.mp4" type="video/mp4" />
+          Tu navegador no soporta videos HTML5. Agrega tu archivo video1.mp4 en assets/video/.
+        </video>
+        <div class="video-fallback">
+          <span>Coloca aquí tu video</span>
+          <strong>assets/video/video1.mp4</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-grid" aria-label="Características principales">
+      <article class="mini-card reveal delay-2">
+        <h2>Originalidad</h2>
+        <p>Trabajamos con referencias reconocidas y fragancias auténticas.</p>
+      </article>
+      <article class="mini-card reveal delay-3">
+        <h2>Elegancia</h2>
+        <p>Una experiencia de compra limpia, directa y sofisticada.</p>
+      </article>
+      <article class="mini-card reveal delay-4">
+        <h2>Selección</h2>
+        <p>Perfumes para quienes buscan dejar una impresión duradera.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Noir Essence. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>
